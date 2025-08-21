@@ -1,42 +1,126 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+body {
+  background-color: var(--secondary);
+  color: #ffffff;
+
+  font-family: "Karantina", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+  letter-spacing: 0.5px;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.label {
+  color: var(--white);
+  text-shadow: 0 0 4px #0000005f;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.btn {
+  background-color: var(--primary);
+  color: var(--secondary);
+  border: 3px solid transparent;
+  padding: 0px 16px;
+  font-weight: bold;
+  font-size: 24px;
+  border-radius: 200px;
+  box-shadow: 0px 0px 4px #0000004f;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.btn:hover {
+  background-color: var(--white);
+  color: var(--secondary);
 }
 
-.card {
-  padding: 2em;
+.btn-inverted {
+  background-color: var(--secondary);
+  color: var(--primary);
+  border: 3px solid transparent;
 }
 
-.read-the-docs {
-  color: #888;
+.btn-inverted:hover {
+  background-color: var(--secondary);
+  color: var(--primary);
+  border: 3px solid transparent;
+  background-color: var(--primary);
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.btn-outline {
+  background-color: var(--secondary);
+  color: var(--primary);
+  border: 3px solid var(--primary);
+}
+
+.btn-outline:hover {
+  background-color: var(--primary);
+  color: var(--secondary);
+}
+
+.btn-danger {
+  background-color: var(--red);
+  color: var(--white);
+  border: 3px solid var(--red);
+}
+
+.btn-danger:hover {
+  background-color: transparent;
+  color: var(--red);
+}
+
+.btn-green {
+  background-color: var(--green);
+  color: var(--secondary);
+  border: 3px solid var(--green);
+}
+
+.btn-green:hover {
+  background-color: transparent;
+  color: var(--green);
+  border-color: var(--green);
+}
+
+/* Estilo global do scroll (página inteira e qualquer elemento com overflow)  */
+* {
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: var(--white) var(--secondary); /* cor da barra / cor do track */
+}
+
+.bg-pink {
+  background-color: magenta;
+}
+
+.col,
+.row {
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown .btn {
+  background-color: var(--white);
+  color: var(--secondary);
+  border: 3px solid transparent;
+}
+
+.dropdown .btn:active {
+  background-color: var(--secondary);
+  border-color: var(--secondary);
+  color: var(--white);
+}
+
+/* Cor de fundo do menu */
+.dropdown-menu {
+  background-color: #242424;
+  border: none;
+}
+
+/* Estilo dos itens */
+.dropdown-item {
+  color: #f1f1f1;
+}
+
+/* Hover ativo */
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background-color: #4f4f4f;
+  color: #fff;
 }
